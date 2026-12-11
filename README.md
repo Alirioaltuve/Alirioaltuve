@@ -13,6 +13,14 @@
   <p>
     Construyo sistemas • Automatizo procesos • Creo soluciones
   </p>
+  
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,tailwind,fastapi,sqlite,git,github,linux,vscode" />
+  </a>
+</p>
 
   <br/>
   <h2></h2>
