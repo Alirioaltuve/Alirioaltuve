@@ -4,11 +4,9 @@
 
 ## Hola, soy Alirio
 
-## Full stack Developer - Mérida, VE VE
+## Full Stack Developer | Mérida, Venezuela 🇻🇪
 
-Desarrollador Full Stack enfocado en crear aplicaciones web, sistemas y soluciones tecnológicas. Apasionado por la programación, la automatización y la inteligencia artificial, siempre aprendiendo y construyendo nuevos proyectos.
-
-![GitHub Stats Card](https://ghstats.dev/api/card?username=Alirioaltuve)
+Construyo sistemas • Automatizo procesos • Creo soluciones
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alirioaltuve/Alirioaltuve/output/github-contribution-grid-snake-dark.svg"/>
